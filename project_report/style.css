@@ -1,0 +1,109 @@
+/* Minimalistic stylesheet for project reporting site */
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background: #f9f9f9;
+    color: #333;
+}
+
+header {
+    background: #282c34;
+    color: white;
+    padding: 1rem 0;
+    text-align: center;
+}
+
+header .tagline {
+    font-size: 0.9rem;
+    color: #ccc;
+}
+
+nav {
+    background: #fff;
+    border-bottom: 1px solid #ddd;
+}
+
+nav ul {
+    margin: 0;
+    padding: 0.5rem;
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    position: relative;
+}
+
+nav li {
+    margin: 0 1rem;
+    position: relative;
+}
+
+nav a {
+    text-decoration: none;
+    color: #282c34;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* dropdown styles */
+nav li.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+nav .dropdown-content {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    min-width: 120px;
+    z-index: 1000;
+}
+
+nav .dropdown-content li {
+    margin: 0;
+    padding: 0;
+}
+
+nav .dropdown-content a {
+    display: block;
+    padding: 0.5rem 1rem;
+    color: #282c34;
+}
+
+nav .dropdown-content a:hover {
+    background: #f0f0f0;
+}
+
+/* summary section styling (reuse report-week) */
+
+main {
+    max-width: 800px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+.report-week {
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.report-week h2 {
+    margin-top: 0;
+}
+
+footer {
+    text-align: center;
+    padding: 1rem 0;
+    font-size: 0.85rem;
+    color: #666;
+}
